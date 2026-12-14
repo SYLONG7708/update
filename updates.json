@@ -34,7 +34,7 @@
       "minAndroid": "依 APK 設定",
       "targetSdk": "36",
       "sizeLabel": "2.5 MB",
-      "apkUrl": "https://github.com/SYLONG7708/update/releases/download/apk-cloud/tw.com.shenyue.assistant-110.apk",
+      "apkUrl": "https://raw.githubusercontent.com/SYLONG7708/shen-yue-iphone-assistant/1917f9755763433ed79141f07e1845705da188cd/releases/1.0.10-cloud-sync-fix/%E7%94%B3%E6%82%85%E8%BB%8A%E6%A9%9F%E5%8A%A9%E6%89%8B.apk",
       "sha256": "ada86dc494bbd77d740645c7832b08e2621ce8e045a7f54aef673aca09aac0c0",
       "imageUrl": "https://sylong7708.github.io/shen-yue-iphone-assistant/assets/update-gallery/tw.com.shenyue.assistant-110-photo-1.png",
       "iconUrl": "https://sylong7708.github.io/shen-yue-iphone-assistant/assets/update-icons/tw.com.shenyue.assistant-110-icon.png",
